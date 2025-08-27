@@ -1,0 +1,140 @@
+/* Gaya umum untuk seluruh halaman */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #f2f7ff 0%, #d6e4ff 100%);
+    margin: 0;
+    padding: 20px;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Judul halaman */
+h1 {
+    text-align: center;
+    color: #c6ff2b;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px #b3c6ff;
+}
+
+/* Tabel gaya */
+table {
+    width: 90%;
+    margin: 0 auto 40px auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 6px 24px rgba(43, 78, 255, 0.08);
+    border-radius: 12px;
+    overflow: hidden;
+    font-size: 1rem;
+}
+
+th,
+td {
+    padding: 16px 18px;
+    border-bottom: 1px solid #e3e8f0;
+    text-align: left;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #dbff3a;
+    color: #fff;
+    font-size: 1.08rem;
+    letter-spacing: 1px;
+    border-top: 2px solid #dbff3a;
+    width: 100%;
+}
+
+.card-header {
+    background-color: #c6ff2b;
+}
+
+tr:hover {
+    background-color: #e0eaff;
+    transition: background 0.2s;
+    box-shadow: 0 2px 12px rgba(43, 78, 255, 0.1);
+}
+
+/* Tombol */
+
+a,
+button {
+    text-decoration: none;
+    border: none;
+    padding: 8px 18px;
+    margin: 4px 2px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+    box-shadow: 0 2px 6px rgba(43, 78, 255, 0.07);
+    outline: none;
+    letter-spacing: 0.5px;
+}
+
+a {
+    background-color: #ffb703;
+    color: #fff;
+    display: inline-block;
+    margin-right: 6px;
+}
+a:hover,
+a:focus {
+    background-color: #ff9800;
+    box-shadow: 0 2px 8px rgba(255, 183, 3, 0.15);
+    transform: translateY(-2px) scale(1.04);
+}
+
+form button {
+    background-color: #ef233c;
+    color: #fff;
+    margin-left: 0;
+    min-width: 80px;
+    letter-spacing: 0.5px;
+}
+form button:hover,
+form button:focus {
+    background-color: #d90429;
+    box-shadow: 0 2px 8px rgba(239, 35, 60, 0.15);
+    transform: translateY(-2px) scale(1.04);
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    table,
+    thead,
+    tbody,
+    th,
+    td,
+    tr {
+        display: block;
+        width: 100%;
+    }
+    thead tr {
+        display: none;
+    }
+    tr {
+        margin-bottom: 18px;
+        box-shadow: 0 2px 8px rgba(43, 78, 255, 0.07);
+        border-radius: 8px;
+        background: #fff;
+    }
+    td {
+        padding: 14px 10px 14px 50%;
+        position: relative;
+        text-align: left;
+        border: none;
+        border-bottom: 1px solid #e3e8f0;
+        min-height: 48px;
+    }
+    td:before {
+        position: absolute;
+        left: 16px;
+        top: 14px;
+        content: attr(data-label);
+        font-weight: bold;
+        color: #2b4eff;
+        font-size: 0.98em;
+    }
+}

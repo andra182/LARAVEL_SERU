@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f9;
+}
+
+.header img {
+    display: block;
+    width: 100vw;
+    height: auto;
+}
+
+.menu {
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+.menu a.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.kiri {
+    width: 40%;
+    float: left;
+    padding: 20px;
+}
+
+.kanan {
+    width: 55%;
+    float: right;
+    padding: 20px;
+    background: #fff;
+    border-left: 2px solid #ddd;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 15px;
+    background: #fff;
+}
+
+button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.button1 {
+    background: #4caf50;
+    color: white;
+}
+
+.button-info {
+    background: #2196f3;
+    color: white;
+}
+
+.button-danger {
+    background: #f44336;
+    color: white;
+}
+
+.button-success {
+    background: #28a745;
+    color: white;
+}
+
+.gallery {
+    text-align: center;
+    margin: 20px;
+}
+
+.gallery img {
+    width: 300px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+}
+
+.footer {
+    clear: both;
+    background: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
